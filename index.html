@@ -1,114 +1,108 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
-/* Additional portfolio sections */
-main{width:100%}
-main>section{max-width:1040px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left,0px));}
-#about,#education,#skills,#project{padding-block:38px 24px}
-.info-section{scroll-margin-top:24px}
-.info-card{background:linear-gradient(160deg,#171a2b,var(--card));border:1px solid var(--line);border-radius:20px;padding:24px}
-.info-card h3{font-size:1.15rem;margin-bottom:10px;color:var(--fg)}
-.muted{color:var(--muted);margin-top:6px}
-.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.chips{display:flex;flex-wrap:wrap;gap:9px}
-.chips span{display:inline-flex;padding:7px 12px;border:1px solid var(--line);border-radius:99px;background:#0b0e19;color:var(--fg);font-size:.9rem}
-#project{padding-block:38px 24px}
-#project p{color:var(--muted)}
-nav a{font-size:.9rem}
-@media(max-width:600px){.hero{gap:26px;padding-block:48px}.hero>div.text{flex-basis:100%}nav{gap:8px}nav a{padding:7px 12px;font-size:.82rem}.info-card{padding:20px}}
-</style></head><body>
-<title>Christian Rey B. Sanico | Personal Portfolio</title>
-<meta content="Personal portfolio of Christian Rey B. Sanico, a BSIT student. Shows a photo, a short introduction, the GeoGene capstone project and webinar certificates that open larger when selected. Dark website with violet and cyan glow." name="claude:search"/>
-<meta content="cover" name="claude:viewport-fit-sides"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
-<style>
-/* layout: centered-left split hero with glowing photo ring, bento cards, hover-lift certificates */
-:root{--bg:#07080f;--card:#11131f;--fg:#f1f3fb;--muted:#a3a9c2;--line:#262a3f;--a:#8b5cf6;--b:#22d3ee;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:radial-gradient(700px 500px at 85% 0,rgba(139,92,246,.28),transparent 70%),radial-gradient(600px 500px at 0 35%,rgba(34,211,238,.16),transparent 70%),var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.hero{display:flex;flex-wrap:wrap-reverse;gap:40px;align-items:center;padding-block:72px}
-.hero>div.text{flex:1 1 360px;min-width:0}
-h1{font-size:clamp(2.8rem,9vw,5.4rem);letter-spacing:-.03em}
-h1 span{display:block;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{color:var(--muted);margin:18px 0 0;font-size:1.1rem}
-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-nav a{color:var(--fg);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:8px 20px;background:var(--card);transition:.2s}
-nav a:hover,nav a:focus-visible{border-color:var(--b);box-shadow:0 0 20px rgba(34,211,238,.35)}
-.ring{position:relative;width:min(300px,75vw);aspect-ratio:1;margin:0 auto;border-radius:50%}
-.ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--a),var(--b),transparent 70%,var(--a));animation:spin 7s linear infinite;box-shadow:0 0 70px rgba(139,92,246,.45)}
-.photo{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px);object-fit:cover;object-position:50% 25%;border-radius:50%;background:#fff}
-@keyframes spin{to{transform:rotate(1turn)}}
-.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.bento section,figure{background:linear-gradient(160deg,#171a2b,var(--card));border:1px solid var(--line);border-radius:22px}
-.bento section{padding:28px}
-h2{font-size:1.8rem;margin-bottom:16px}
-p{margin:0;max-width:65ch}
-.project h3{font-size:2.6rem;margin-bottom:10px;color:var(--b)}
-#events{padding-block:64px 0}
-#certificates{padding-block:64px}
-figure.event button{aspect-ratio:16/9}
-figure.event img{object-fit:cover}
-.note{color:var(--muted);margin-bottom:24px;font-size:.95rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
-figure{margin:0;padding:10px;transition:transform .25s,box-shadow .25s,border-color .25s}
-figure:hover{transform:translateY(-8px);border-color:var(--a);box-shadow:0 18px 40px rgba(139,92,246,.3)}
-figure button{all:unset;display:block;width:100%;cursor:zoom-in;background:#fff;aspect-ratio:4/3;border-radius:14px;overflow:hidden}
-figure button:focus-visible{outline:3px solid var(--b)}
-figure img{width:100%;height:100%;object-fit:contain;display:block}
-figcaption{padding:16px 8px 8px}
-figcaption h3{font-size:1.05rem;margin-bottom:8px;line-height:1.3}
-figcaption p{color:var(--muted);font-size:.88rem}
-dialog{border:0;border-radius:12px;padding:0;max-width:min(94vw,900px);background:#fff;cursor:zoom-out}
-dialog img{display:block;width:100%;max-height:90vh;object-fit:contain}
-dialog::backdrop{background:rgba(2,3,8,.88)}
-footer{padding-block:28px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-#contact{padding-block:40px 56px}
-.contact-section h2{margin-bottom:12px}
-.contact-list{display:grid;gap:12px;max-width:720px;background:linear-gradient(160deg,#171a2b,var(--card));border:1px solid var(--line);border-radius:22px;padding:24px}
-.contact-list p{overflow-wrap:anywhere}
-.contact-list strong{color:var(--fg)}
-.contact-list a{color:var(--b);text-decoration:none}
-.contact-list a:hover,.contact-list a:focus-visible{text-decoration:underline}
-@media (prefers-reduced-motion:reduce){.ring::before{animation:none}html{scroll-behavior:auto}figure{transition:none}}
-</style>
-<header><div class="wrap hero">
-<div class="text"><h1>Christian Rey <span>B. Sanico</span></h1>
-<p class="role">BS Information Technology · Northern Bukidnon State College</p>
-<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#project">Projects</a><a href="#events">Activities</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav></div>
-<div class="ring"><img alt="Portrait of Christian Rey B. Sanico" class="photo" src="assets/image-01.jpg"/></div>
-</div></header>
-<main class="wrap">
-<div class="bento">
-<section id="about"><h2>About me</h2>
-<p>I am an Information Technology student at the Institute for Computer Studies, Northern Bukidnon State College. I am interested in web development, user experience design and smart device projects, and I keep learning through webinars alongside my studies.</p></section><section class="info-section" id="education"><h2>Educational Background</h2><div class="info-card"><h3>Bachelor of Science in Information Technology</h3><p>Northern Bukidnon State College</p><p class="muted">Institute for Computer Studies</p></div></section><section class="info-section" id="skills"><h2>Technical Skills and Tools</h2><p class="note">Technologies and tools used or explored through my academic work and capstone project.</p><div class="skill-grid"><div class="info-card"><h3>Web Development</h3><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>Bootstrap</span></div></div><div class="info-card"><h3>Database and Tools</h3><div class="chips"><span>MariaDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>Visual Studio Code</span><span>XAMPP</span></div></div><div class="info-card"><h3>Mapping and Development</h3><div class="chips"><span>Leaflet.js</span><span>OpenStreetMap</span><span>FamilyTree JS</span><span>Tesseract OCR</span></div></div></div></section>
-<section class="project info-section" id="project"><h2>Capstone project</h2>
-<h3>GeoGene</h3>
-<p>GeoGene is our capstone project: a genealogy platform designed to generate family trees and show geographic lineage distribution in Manolo Fortich. It aims to help organize family relationships and make lineage information easier to explore.</p></section>
-</div>
-<section class="info-section" id="events"><h2>Events</h2>
-<figure class="event"><button aria-label="View TechFusion photo" type="button"><img alt="Christian holding a certificate on stage with three others at TechFusion" src="assets/image-02.jpg"/></button><figcaption><h3>TechFusion: Bridging Intelligence, Innovation and Communication</h3><p>Committee Head, Documentation and Evaluation Committee</p></figcaption></figure></section>
-<section class="info-section" id="certificates"><h2>Certificates</h2>
-<p class="note">Certificates of participation from Ethel Programming Computer Programming Services, held via Google Meet. Select one to view it larger.</p>
-<div class="grid"><figure><button aria-label="View certificate: ESP8266: Power-Up, Turning Ideas Into Smart Projects" type="button"><img alt="Certificate of Participation, ESP8266: Power-Up, Turning Ideas Into Smart Projects" src="assets/image-03.jpg"/></button><figcaption><h3>ESP8266: Power-Up, Turning Ideas Into Smart Projects</h3><p>September 9, 2026 · 1-hour online webinar</p></figcaption></figure><figure><button aria-label="View certificate: UI and UX for Web Developers" type="button"><img alt="Certificate of Participation, UI and UX for Web Developers" src="assets/image-04.jpg"/></button><figcaption><h3>UI and UX for Web Developers</h3><p>September 9, 2026 · 1-hour online webinar</p></figcaption></figure><figure><button aria-label="View certificate: AI, Data Analytics, and Networking Technology" type="button"><img alt="Certificate of Participation, AI, Data Analytics, and Networking Technology" src="assets/image-05.jpg"/></button><figcaption><h3>AI, Data Analytics, and Networking Technology</h3><p>September 8, 2026 · 1-hour online webinar</p></figcaption></figure></div></section>
-<section class="contact-section info-section" id="contact">
-<h2>Contact Information</h2>
-<p class="note">Feel free to reach out through the following contact details.</p>
-<div class="contact-list">
-<p><strong>Facebook:</strong> <a href="https://www.facebook.com/christian.sanico.731" rel="noopener noreferrer" target="_blank">christian.sanico.731</a></p>
-<p><strong>GitHub:</strong> <a href="https://github.com/Christin24953" rel="noopener noreferrer" target="_blank">github.com/Christin24953</a></p>
-<p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/christian-rey-bocon-sanico-bba116457/" rel="noopener noreferrer" target="_blank">Christian Rey Bocon Sanico</a></p>
-<p><strong>Contact Number:</strong> <a href="tel:09667645461">09667645461</a></p>
-<p><strong>Email:</strong> <a href="mailto:christianreyboconsanico@gmail.com">christianreyboconsanico@gmail.com</a></p>
-</div>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aldrin P. Sain | Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="container hero">
+  <div class="hero-text">
+    <h1>Aldrin <span>P. Sain</span></h1>
+    <p class="role">BS Information Technology · Northern Bukidnon State College</p>
+    <nav class="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#project">Project</a>
+      <a href="#events">Events</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="avatar-ring"><img alt="Portrait of Aldrin P. Sain" src="assets/images/profile.jpg"></div>
+</header>
+
+<main class="container">
+
+<section id="about">
+  <h2>About me</h2>
+  <div class="card"><p>I am a BS Information Technology student at the Institute for Computer Studies, Northern Bukidnon State College. I am interested in web development, UI/UX, IoT, networking and cybersecurity, and I keep learning through webinars and events alongside my studies.</p></div>
 </section>
-<footer>© 2026 Christian Rey B. Sanico · Personal Portfolio</footer>
+
+<section id="skills">
+  <h2>Skills and tools</h2>
+  <div class="grid">
+    <div class="card"><h3>Web Development</h3><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>Bootstrap</span></div></div>
+    <div class="card"><h3>Database and Tools</h3><div class="chips"><span>MariaDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>XAMPP</span></div></div>
+    <div class="card"><h3>Mapping and Libraries</h3><div class="chips"><span>Leaflet.js</span><span>OpenStreetMap</span><span>FamilyTree JS</span><span>Tesseract OCR</span></div></div>
+  </div>
+</section>
+
+<section id="project">
+  <h2>Capstone project</h2>
+  <div class="card">
+    <h3 class="project-title">GeoGene</h3>
+    <p>A genealogy platform that generates family trees and shows the geographic distribution of lineages in Manolo Fortich, making family relationships easier to organize and explore.</p>
+  </div>
+</section>
+
+<section id="events" class="events">
+  <h2>Events</h2>
+  <div class="grid">
+    <figure class="gallery-item">
+      <button type="button" aria-label="View TechFusion photo"><img alt="Aldrin with the TechFusion organizing team on stage" src="assets/images/event-techfusion.jpg"></button>
+      <figcaption><h3>TechFusion: Bridging Intelligence, Innovation and Communication</h3><p>Committee Head, Documentation and Evaluation Committee</p></figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <button type="button" aria-label="View Campus DEVCON photo"><img alt="Campus DEVCON @NBSC stage with the Learn. Build. Innovate. banner" src="assets/images/event-devcon.jpg"></button>
+      <figcaption><h3>Campus DEVCON @NBSC</h3><p>September 9, 2026 · Northern Bukidnon State College</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <p class="muted section-note">Certificates of participation. Select one to view it larger.</p>
+  <div class="grid">
+    <figure class="gallery-item">
+      <button type="button" aria-label="View certificate: ESP8266"><img loading="lazy" alt="Certificate of Participation: ESP8266: Power-Up, Turning Ideas into Smart Projects" src="assets/images/cert-esp8266.jpg"></button>
+      <figcaption><h3>ESP8266: Power-Up, Turning Ideas into Smart Projects</h3><p>September 9, 2026 · 1-hour webinar · Google Meet</p></figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <button type="button" aria-label="View certificate: UI and UX for Web Developers"><img loading="lazy" alt="Certificate of Participation: UI and UX for Web Developers" src="assets/images/cert-ui-ux.jpg"></button>
+      <figcaption><h3>UI and UX for Web Developers</h3><p>September 9, 2026 · 1-hour webinar · Google Meet</p></figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <button type="button" aria-label="View certificate: Beyond Connectivity"><img loading="lazy" alt="Certificate of Participation: Beyond Connectivity: Network Security and Data Privacy in IoT" src="assets/images/cert-beyond-connectivity.jpg"></button>
+      <figcaption><h3>Beyond Connectivity: Network Security and Data Privacy in IoT</h3><p>September 10, 2026 · 2-hour webinar · Google Meet</p></figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <button type="button" aria-label="View certificate: Cybersecurity Essentials"><img loading="lazy" alt="Certificate of Participation: Cybersecurity Essentials: Protect Your Data. Secure Your Business." src="assets/images/cert-cybersecurity.jpg"></button>
+      <figcaption><h3>Cybersecurity Essentials: Protect Your Data. Secure Your Business.</h3><p>November 7, 2026 · 1-hour webinar · Google Meet · MV Consultancy</p></figcaption>
+    </figure>
+    <figure class="gallery-item">
+      <button type="button" aria-label="View certificate: Secure Software Development"><img loading="lazy" alt="Certificate of Participation: Secure Software Development: Programming, API Security, and Cyber Defense" src="assets/images/cert-secure-software.jpg"></button>
+      <figcaption><h3>Secure Software Development: Programming, API Security, and Cyber Defense</h3><p>November 9, 2026 · 1-hour webinar · Google Meet</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card contact-card">
+    <p><strong>Facebook:</strong> <a href="https://www.facebook.com/alal.drin.0403" target="_blank" rel="noopener noreferrer">View profile</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/Aldrinsain" target="_blank" rel="noopener noreferrer">github.com/Aldrinsain</a></p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aldrin-sain-95428641b/" target="_blank" rel="noopener noreferrer">View profile</a></p>
+    <p><strong>Phone:</strong> <a href="tel:09126217651">09126217651</a></p>
+    <p><strong>Email:</strong> <a href="mailto:aldrinsainpilotonsain2003@gmail.com">aldrinsainpilotonsain2003@gmail.com</a></p>
+  </div>
+</section>
+
 </main>
-<dialog id="box"><img alt="" id="big"/></dialog>
-<script>
-const box=document.getElementById('box'),big=document.getElementById('big');
-document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');big.src=i.src;big.alt=i.alt;box.showModal()});
-box.onclick=()=>box.close();
-</script>
-</body></html>
+
+<footer class="container">© 2026 Aldrin P. Sain · Personal Portfolio</footer>
+
+<dialog id="viewer"><img id="viewer-img" alt=""></dialog>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,316 @@
+/* ==========================================================
+   Aldrin P. Sain | Portfolio
+   Table of contents
+   1. Variables & reset
+   2. Layout
+   3. Hero & navigation
+   4. Sections & cards
+   5. Gallery (events & certificates)
+   6. Skills chips
+   7. Contact
+   8. Image viewer (dialog) & footer
+   9. Accessibility
+   ========================================================== */
+
+
+/* ---------- 1. Variables & reset ---------- */
+:root {
+  --bg: #06120d;
+  --card: #0d2018;
+  --fg: #f4f7f1;
+  --muted: #9db5a6;
+  --line: #1f3a2d;
+  --gold: #fbbf24;
+  --green: #34d399;
+
+  color-scheme: dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+body {
+  margin: 0;
+  color: var(--fg);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(rgba(251, 191, 36, .10) 1px, transparent 1.3px) 0 0 / 26px 26px,
+    radial-gradient(800px 520px at 100% 0, rgba(251, 191, 36, .20), transparent 70%),
+    radial-gradient(700px 520px at 0 45%, rgba(52, 211, 153, .20), transparent 70%),
+    radial-gradient(600px 400px at 90% 90%, rgba(16, 185, 129, .18), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+h1, h2, h3 { margin: 0; line-height: 1.15; }
+p { margin: 0; }
+
+
+/* ---------- 2. Layout ---------- */
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+
+/* ---------- 3. Hero & navigation ---------- */
+.hero {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  gap: 40px;
+  padding: 64px 0;
+}
+
+.hero-text { flex: 1 1 340px; }
+
+.hero h1 {
+  font-size: clamp(2.8rem, 10vw, 5.2rem);
+  letter-spacing: -.03em;
+}
+
+.hero h1 span {
+  display: block;
+  background: linear-gradient(90deg, var(--gold), var(--green));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.role {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.nav a {
+  padding: 7px 16px;
+  color: var(--fg);
+  font-size: .9rem;
+  text-decoration: none;
+  background: rgba(13, 32, 24, .85);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  transition: .2s;
+}
+
+.nav a:hover {
+  border-color: var(--green);
+  box-shadow: 0 0 18px rgba(52, 211, 153, .45);
+}
+
+/* Profile picture with rotating gradient ring */
+.avatar-ring {
+  position: relative;
+  width: min(300px, 75vw);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 50%;
+}
+
+.avatar-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(var(--gold), var(--green), transparent 70%, var(--gold));
+  box-shadow: 0 0 70px rgba(251, 191, 36, .4);
+  animation: spin 7s linear infinite;
+}
+
+.avatar-ring img {
+  position: absolute;
+  inset: 7px;
+  width: calc(100% - 14px);
+  height: calc(100% - 14px);
+  object-fit: cover;
+  object-position: 50% 22%;
+  border-radius: 50%;
+  background: #fff;
+}
+
+@keyframes spin { to { transform: rotate(1turn); } }
+
+
+/* ---------- 4. Sections & cards ---------- */
+section {
+  padding: 36px 0;
+  scroll-margin-top: 16px;
+}
+
+section h2 {
+  margin-bottom: 18px;
+  font-size: 1.8rem;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--gold), var(--green));
+}
+
+.card,
+.gallery-item {
+  background: linear-gradient(160deg, #123024, var(--card));
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.card { padding: 24px; }
+
+.project-title {
+  margin-bottom: 10px;
+  color: var(--green);
+  font-size: 2.4rem;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.section-note { margin-bottom: 18px; }
+
+
+/* ---------- 5. Gallery (events & certificates) ---------- */
+.gallery-item {
+  margin: 0;
+  padding: 10px;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 16px 36px rgba(251, 191, 36, .25);
+}
+
+.gallery-item button {
+  all: unset;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.gallery-item button:focus-visible { outline: 3px solid var(--green); }
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Event photos fill the frame; certificates stay fully visible */
+.events .gallery-item img { object-fit: cover; }
+
+.gallery-item figcaption { padding: 14px 6px 6px; }
+
+.gallery-item figcaption h3 {
+  margin-bottom: 6px;
+  font-size: 1.02rem;
+  line-height: 1.3;
+}
+
+.gallery-item figcaption p {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+
+/* ---------- 6. Skills chips ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.chips span {
+  padding: 6px 12px;
+  font-size: .88rem;
+  background: #081a12;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+}
+
+
+/* ---------- 7. Contact ---------- */
+.contact-card {
+  display: grid;
+  gap: 10px;
+  max-width: 720px;
+}
+
+.contact-card p { overflow-wrap: anywhere; }
+
+.contact-card a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+.contact-card a:hover { text-decoration: underline; }
+
+
+/* ---------- 8. Image viewer (dialog) & footer ---------- */
+dialog {
+  max-width: min(94vw, 1000px);
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  cursor: zoom-out;
+}
+
+dialog img {
+  display: block;
+  width: 100%;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+dialog::backdrop { background: rgba(2, 4, 12, .9); }
+
+footer {
+  padding: 26px 0;
+  color: var(--muted);
+  font-size: .9rem;
+  border-top: 1px solid var(--line);
+}
+
+
+/* ---------- 9. Accessibility ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .avatar-ring::before { animation: none; }
+  .gallery-item { transition: none; }
+}
