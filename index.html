@@ -71,3 +71,44 @@ footer{padding-block:28px;border-top:1px solid var(--line);color:var(--muted);fo
 .contact-list strong{color:var(--fg)}
 .contact-list a{color:var(--b);text-decoration:none}
 .contact-list a:hover,.contact-list a:focus-visible{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){.ring::before{animation:none}html{scroll-behavior:auto}figure{transition:none}}
+</style>
+<header><div class="wrap hero">
+<div class="text"><h1>Christian Rey <span>B. Sanico</span></h1>
+<p class="role">BS Information Technology · Northern Bukidnon State College</p>
+<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#project">Projects</a><a href="#events">Activities</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav></div>
+<div class="ring"><img alt="Portrait of Christian Rey B. Sanico" class="photo" src="assets/image-01.jpg"/></div>
+</div></header>
+<main class="wrap">
+<div class="bento">
+<section id="about"><h2>About me</h2>
+<p>I am an Information Technology student at the Institute for Computer Studies, Northern Bukidnon State College. I am interested in web development, user experience design and smart device projects, and I keep learning through webinars alongside my studies.</p></section><section class="info-section" id="education"><h2>Educational Background</h2><div class="info-card"><h3>Bachelor of Science in Information Technology</h3><p>Northern Bukidnon State College</p><p class="muted">Institute for Computer Studies</p></div></section><section class="info-section" id="skills"><h2>Technical Skills and Tools</h2><p class="note">Technologies and tools used or explored through my academic work and capstone project.</p><div class="skill-grid"><div class="info-card"><h3>Web Development</h3><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>Bootstrap</span></div></div><div class="info-card"><h3>Database and Tools</h3><div class="chips"><span>MariaDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>Visual Studio Code</span><span>XAMPP</span></div></div><div class="info-card"><h3>Mapping and Development</h3><div class="chips"><span>Leaflet.js</span><span>OpenStreetMap</span><span>FamilyTree JS</span><span>Tesseract OCR</span></div></div></div></section>
+<section class="project info-section" id="project"><h2>Capstone project</h2>
+<h3>GeoGene</h3>
+<p>GeoGene is our capstone project: a genealogy platform designed to generate family trees and show geographic lineage distribution in Manolo Fortich. It aims to help organize family relationships and make lineage information easier to explore.</p></section>
+</div>
+<section class="info-section" id="events"><h2>Events</h2>
+<figure class="event"><button aria-label="View TechFusion photo" type="button"><img alt="Christian holding a certificate on stage with three others at TechFusion" src="assets/image-02.jpg"/></button><figcaption><h3>TechFusion: Bridging Intelligence, Innovation and Communication</h3><p>Committee Head, Documentation and Evaluation Committee</p></figcaption></figure></section>
+<section class="info-section" id="certificates"><h2>Certificates</h2>
+<p class="note">Certificates of participation from Ethel Programming Computer Programming Services, held via Google Meet. Select one to view it larger.</p>
+<div class="grid"><figure><button aria-label="View certificate: ESP8266: Power-Up, Turning Ideas Into Smart Projects" type="button"><img alt="Certificate of Participation, ESP8266: Power-Up, Turning Ideas Into Smart Projects" src="assets/image-03.jpg"/></button><figcaption><h3>ESP8266: Power-Up, Turning Ideas Into Smart Projects</h3><p>September 9, 2026 · 1-hour online webinar</p></figcaption></figure><figure><button aria-label="View certificate: UI and UX for Web Developers" type="button"><img alt="Certificate of Participation, UI and UX for Web Developers" src="assets/image-04.jpg"/></button><figcaption><h3>UI and UX for Web Developers</h3><p>September 9, 2026 · 1-hour online webinar</p></figcaption></figure><figure><button aria-label="View certificate: AI, Data Analytics, and Networking Technology" type="button"><img alt="Certificate of Participation, AI, Data Analytics, and Networking Technology" src="assets/image-05.jpg"/></button><figcaption><h3>AI, Data Analytics, and Networking Technology</h3><p>September 8, 2026 · 1-hour online webinar</p></figcaption></figure></div></section>
+<section class="contact-section info-section" id="contact">
+<h2>Contact Information</h2>
+<p class="note">Feel free to reach out through the following contact details.</p>
+<div class="contact-list">
+<p><strong>Facebook:</strong> <a href="https://www.facebook.com/christian.sanico.731" rel="noopener noreferrer" target="_blank">christian.sanico.731</a></p>
+<p><strong>GitHub:</strong> <a href="https://github.com/Christin24953" rel="noopener noreferrer" target="_blank">github.com/Christin24953</a></p>
+<p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/christian-rey-bocon-sanico-bba116457/" rel="noopener noreferrer" target="_blank">Christian Rey Bocon Sanico</a></p>
+<p><strong>Contact Number:</strong> <a href="tel:09667645461">09667645461</a></p>
+<p><strong>Email:</strong> <a href="mailto:christianreyboconsanico@gmail.com">christianreyboconsanico@gmail.com</a></p>
+</div>
+</section>
+<footer>© 2026 Christian Rey B. Sanico · Personal Portfolio</footer>
+</main>
+<dialog id="box"><img alt="" id="big"/></dialog>
+<script>
+const box=document.getElementById('box'),big=document.getElementById('big');
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');big.src=i.src;big.alt=i.alt;box.showModal()});
+box.onclick=()=>box.close();
+</script>
+</body></html>
