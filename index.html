@@ -15,3 +15,27 @@ main>section{max-width:1040px;margin-inline:auto;padding-inline:max(20px,env(saf
 #project p{color:var(--muted)}
 nav a{font-size:.9rem}
 @media(max-width:600px){.hero{gap:26px;padding-block:48px}.hero>div.text{flex-basis:100%}nav{gap:8px}nav a{padding:7px 12px;font-size:.82rem}.info-card{padding:20px}}
+</style></head><body>
+<title>Christian Rey B. Sanico | Personal Portfolio</title>
+<meta content="Personal portfolio of Christian Rey B. Sanico, a BSIT student. Shows a photo, a short introduction, the GeoGene capstone project and webinar certificates that open larger when selected. Dark website with violet and cyan glow." name="claude:search"/>
+<meta content="cover" name="claude:viewport-fit-sides"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+/* layout: centered-left split hero with glowing photo ring, bento cards, hover-lift certificates */
+:root{--bg:#07080f;--card:#11131f;--fg:#f1f3fb;--muted:#a3a9c2;--line:#262a3f;--a:#8b5cf6;--b:#22d3ee;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(700px 500px at 85% 0,rgba(139,92,246,.28),transparent 70%),radial-gradient(600px 500px at 0 35%,rgba(34,211,238,.16),transparent 70%),var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.hero{display:flex;flex-wrap:wrap-reverse;gap:40px;align-items:center;padding-block:72px}
+.hero>div.text{flex:1 1 360px;min-width:0}
+h1{font-size:clamp(2.8rem,9vw,5.4rem);letter-spacing:-.03em}
+h1 span{display:block;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:var(--muted);margin:18px 0 0;font-size:1.1rem}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+nav a{color:var(--fg);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:8px 20px;background:var(--card);transition:.2s}
+nav a:hover,nav a:focus-visible{border-color:var(--b);box-shadow:0 0 20px rgba(34,211,238,.35)}
+.ring{position:relative;width:min(300px,75vw);aspect-ratio:1;margin:0 auto;border-radius:50%}
+.ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--a),var(--b),transparent 70%,var(--a));animation:spin 7s linear infinite;box-shadow:0 0 70px rgba(139,92,246,.45)}
+.photo{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px);object-fit:cover;object-position:50% 25%;border-radius:50%;background:#fff}
